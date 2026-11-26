@@ -1,29 +1,73 @@
-# NASA Mission Control Project
+# nasa-project
 
-The completed version of our NASA project from [Complete Node.js Developer: Zero to Mastery](https://academy.zerotomastery.io/a/aff_jqtq5631/external?affcode=441520_1jw4f2ay).
+> NASA Mission Control — Full-Stack Space Launch Scheduler using real NASA Exoplanet data
 
-Keep in mind that we recommend you code along with us and use this only if you ever get stuck or you don't like to code along.
+---
 
-## Getting Started
+## 📋 About
 
-1. Ensure you have Node.js installed.
-2. Create a free [Mongo Atlas](https://www.mongodb.com/atlas/database) database online or start a local MongoDB database.
-3. Create a `server/.env` file with a `MONGO_URL` property set to your MongoDB connection string.
-4. In the terminal, run: `npm install`
+NASA Mission Control — Full-Stack Space Launch Scheduler using real NASA Exoplanet data
 
-## Running the Project
+Built by [Mustafa Mahmoud](https://mustafa-mahmoud.vercel.app) — Full-Stack Developer from Cairo, Egypt 🇪🇬
 
-1. In the terminal, run: `npm run deploy`
-2. Browse to the mission control frontend at [localhost:8000](http://localhost:8000) and schedule an interstellar launch!
+### ✨ Key Features
 
-## Docker
+- 🚀 Modern, production-ready codebase
+- 📱 Fully responsive design
+- ⚡ Optimized performance
+- 🎨 Clean and intuitive UI/UX
 
-1. Ensure you have the latest version of Docker installed
-2. Run `docker build -t nasa-project .`
-3. Run `docker run -it -p 8000:8000 nasa-project`
+---
 
-## Running the Tests
+## 🛠️ Tech Stack
 
-To run any automated tests, run `npm test`. This will: 
-* Run all the client-side tests: `npm test --prefix client`
-* Run all the server-side tests: `npm test --prefix server` 
+| Technology | Version |
+|-----------|---------|
+| `Node.js` | latest |
+| `Express` | latest |
+| `MongoDB` | latest |
+| `React` | latest |
+| `NASA` | API |
+
+---
+
+## 🚀 Setup
+
+```bash
+git clone https://github.com/mustafaelzoghby/nasa-project
+cd nasa-project
+
+# Frontend
+pnpm install && pnpm run dev
+
+# Backend
+cd server && npm install && npm run dev
+```
+
+## ⚙️ Environment Variables
+
+Create a `.env` / `.env.local` file (never commit it):
+
+```env
+DATABASE_URL=your_db_url
+SECRET_KEY=your_secret
+API_URL=your_api_url
+```
+
+
+---
+
+## 👨💻 Author
+
+**Mustafa Mahmoud** — Full-Stack Developer
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-mustafa--mahmoud.vercel.app-purple?style=flat-square)](https://mustafa-mahmoud.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-mustafaelzoghby-black?style=flat-square&logo=github)](https://github.com/mustafaelzoghby)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mustafa%20Mahmoud-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/mustafa-mahmoud-4a38643b9)
+[![Email](https://img.shields.io/badge/Email-mustafaelzoghby7%40gmail.com-red?style=flat-square&logo=gmail)](mailto:mustafaelzoghby7@gmail.com)
+
+---
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
